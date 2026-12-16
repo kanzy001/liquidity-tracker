@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-14T23:56:17.599557+00:00",
-  "scrape_started": "2026-12-14T23:56:06.263097+00:00",
+  "as_of": "2026-12-16T01:45:08.632982+00:00",
+  "scrape_started": "2026-12-16T01:44:56.652954+00:00",
   "status": "success",
   "errors": [],
   "fed_net_liquidity": {
@@ -22,18 +22,18 @@
   "cb_balance_sheets": {
     "date": "2026-12-09",
     "fed_bs": 6743107.0,
-    "ecb_bs": 6363000.36,
+    "ecb_bs": 6370564.68,
     "pboc_bs": 0.0,
-    "total_bs": 13106107.36
+    "total_bs": 13113671.68
   },
   "cb_rate_decisions": {
-    "date": "2026-12-14",
-    "hikes": 5,
-    "cuts": 7,
-    "holds": 3,
-    "total_cbs": 15,
-    "cut_ratio": 0.4667,
-    "hike_ratio": 0.3333,
+    "date": "2026-12-16",
+    "hikes": 6,
+    "cuts": 3,
+    "holds": 5,
+    "total_cbs": 14,
+    "cut_ratio": 0.2143,
+    "hike_ratio": 0.4286,
     "details": {
       "Federal Reserve": {
         "decision": "hold",
@@ -49,33 +49,27 @@
       },
       "Bank of Japan": {
         "decision": "hike",
-        "current": 1.227,
-        "year_ago": 0.477,
+        "current": 1.228,
+        "year_ago": 0.478,
         "delta_bps": 75.0
       },
       "Bank of Canada": {
-        "decision": "cut",
-        "current": 2.268,
-        "year_ago": 2.485,
-        "delta_bps": -21.8
+        "decision": "hike",
+        "current": 2.52,
+        "year_ago": 2.242,
+        "delta_bps": 27.8
       },
       "Swiss Natl Bank": {
-        "decision": "cut",
-        "current": -0.33,
+        "decision": "hold",
+        "current": -0.24,
         "year_ago": -0.2,
-        "delta_bps": -13.0
+        "delta_bps": -4.0
       },
       "Norges Bank": {
         "decision": "hike",
         "current": 4.5,
         "year_ago": 4.0,
         "delta_bps": 50.0
-      },
-      "Reserve Bank NZ": {
-        "decision": "cut",
-        "current": 4.33,
-        "year_ago": 4.79,
-        "delta_bps": -46.0
       },
       "Peoples Bank China": {
         "decision": "hold",
@@ -84,22 +78,22 @@
         "delta_bps": 0.0
       },
       "Reserve Bank India": {
-        "decision": "cut",
-        "current": 5.69,
+        "decision": "hold",
+        "current": 5.75,
         "year_ago": 5.75,
-        "delta_bps": -6.0
+        "delta_bps": 0.0
       },
       "Bank of Korea": {
         "decision": "hike",
-        "current": 3.029,
-        "year_ago": 2.516,
-        "delta_bps": 51.3
+        "current": 3.094,
+        "year_ago": 2.512,
+        "delta_bps": 58.2
       },
       "Bank of Mexico": {
         "decision": "cut",
-        "current": 5.22,
-        "year_ago": 5.93,
-        "delta_bps": -71.0
+        "current": 5.19,
+        "year_ago": 5.8,
+        "delta_bps": -61.0
       },
       "Central Bank Brazil": {
         "decision": "cut",
@@ -110,38 +104,36 @@
       "SARB South Africa": {
         "decision": "hike",
         "current": 7.25,
-        "year_ago": 7.0,
-        "delta_bps": 25.0
+        "year_ago": 6.92,
+        "delta_bps": 33.0
       },
       "Bank of Indonesia": {
         "decision": "hike",
-        "current": 5.17,
-        "year_ago": 4.01,
-        "delta_bps": 116.0
+        "current": 5.2,
+        "year_ago": 4.03,
+        "delta_bps": 117.0
       },
       "Central Bank Turkey": {
         "decision": "cut",
-        "current": 35.5,
-        "year_ago": 39.0,
+        "current": 34.5,
+        "year_ago": 38.0,
         "delta_bps": -350.0
       }
     }
   },
   "asset_prices": {
-    "date": "2026-12-14",
-    "spx": 7066.17,
-    "btc": 45681.0
+    "date": "2026-12-16",
+    "spx": 6893.46,
+    "btc": 44436.0
   },
   "sp500_ma": {
-    "as_of": "2026-12-11",
-    "price": 7066.17,
-    "sma50": 7521.68,
-    "sma200": 7373.26,
-    "ema21": 7295.42,
+    "as_of": "2026-12-15",
+    "price": 6893.46,
+    "sma50": 7494.91,
+    "sma200": 7374.58,
+    "ema21": 7233.19,
     "series": {
       "dates": [
-        "2025-10-03",
-        "2025-10-06",
         "2025-10-07",
         "2025-10-08",
         "2025-10-09",
@@ -439,11 +431,11 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
       ],
       "closes": [
-        6715.79,
-        6740.28,
         6714.59,
         6753.72,
         6735.11,
@@ -741,11 +733,11 @@
         7257.08,
         7258.07,
         7046.57,
-        7066.17
+        7066.17,
+        6984.58,
+        6893.46
       ],
       "sma50": [
-        6489.88,
-        6496.92,
         6503.96,
         6510.45,
         6518.11,
@@ -1043,11 +1035,11 @@
         7550.57,
         7542.04,
         7533.78,
-        7521.68
+        7521.68,
+        7509.68,
+        7494.91
       ],
       "sma200": [
-        6027.68,
-        6031.0,
         6034.33,
         6037.65,
         6042.06,
@@ -1345,11 +1337,11 @@
         7368.83,
         7370.92,
         7372.76,
-        7373.26
+        7373.26,
+        7374.05,
+        7374.58
       ],
       "ema21": [
-        6622.68,
-        6633.37,
         6640.75,
         6651.02,
         6658.66,
@@ -1647,7 +1639,9 @@
         7354.26,
         7345.52,
         7318.34,
-        7295.42
+        7295.42,
+        7267.16,
+        7233.19
       ]
     }
   }
